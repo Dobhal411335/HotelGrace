@@ -26,7 +26,7 @@ const EnrollNow = () => {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: "HotelTheGrace",
+          title: "Hotel The Grace",
           url: window.location.href,
         });
       } catch (err) {

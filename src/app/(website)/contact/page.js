@@ -3,7 +3,7 @@ import { ContactSection } from "@/components/website/contact/ContactSection";
 export const metadata = {
   title: "Contact",
   description:
-    "Reach out to HotelTheGrace. Send us a note, call us, or WhatsApp — we answer ourselves, no bots, no rush. Located in Tapovan, Rishikesh, Uttarakhand.",
+    "Reach out to Hotel The Grace. Send us a note, call us, or WhatsApp — we answer ourselves, no bots, no rush. Located in Tapovan, Rishikesh, Uttarakhand.",
 };
 
 export default function ContactPage() {

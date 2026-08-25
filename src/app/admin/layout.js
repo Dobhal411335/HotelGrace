@@ -1,7 +1,7 @@
 export const metadata = {
   title: {
-    default: "HotelTheGrace CMS",
-    template: "%s | HotelTheGrace CMS",
+    default: "Hotel The Grace CMS",
+    template: "%s | Hotel The Grace CMS",
   },
   robots: {
     index: false,

@@ -32,9 +32,9 @@ async function getTestimonials() {
 }
 
 export const metadata = {
-  title: "Testimonials | HotelTheGrace",
+  title: "Testimonials | Hotel The Grace",
   description:
-    "Stories from guests who found quiet, clarity, and peace at HotelTheGrace.",
+    "Stories from guests who found quiet, clarity, and peace at Hotel The Grace.",
 };
 
 export default async function TestimonialsPage() {
